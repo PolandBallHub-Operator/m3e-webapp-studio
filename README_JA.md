@@ -1,6 +1,6 @@
 # 🧉 Matech Expressive Studio
 
-**Figmaの直感 × Android Studioの構造美を、Webへ。**  
+**UI design toolの直感 × Application Studioの構造美を、Webへ。**  
 **Material 3 Expressive のUI設計から、Activity遷移・ブロック処理・生JavaScript・ビルド不要HTML出力までブラウザ1つで完結する無料OSSスタジオ。**
 
 [![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](#ライセンス)
