@@ -2,7 +2,7 @@
 
 # 🧉 Matech Expressive Studio
 
-**Where Figma meets Android Studio — for the Open Web.**  
+**Where UI design tool meets App build tools — for the Open Web.**  
 **Design Material 3 Expressive UIs visually, wire up Activity navigation, blocks & real JavaScript, and export zero-build single-file HTML.**
 
 [![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](#license)
